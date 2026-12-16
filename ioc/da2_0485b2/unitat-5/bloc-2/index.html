@@ -960,24 +960,23 @@ try (BufferedReader reader = Files.newBufferedReader(Paths.get(&quot;dades.txt&q
   <div class="code-container">
     <div class="line-numbers" aria-hidden="true"></div>
     <pre role="textbox" aria-readonly="true" aria-label="Codi font"><code class="language-java">public static boolean validarLinia(String linia) {
+    boolean valida = false;
+
     // Verificar que la línia no sigui null ni buida
-    if (linia == null || linia.trim().isEmpty()) {
-        return false;
+    if (linia != null &amp;&amp; !linia.trim().isEmpty()) {
+        // Verificar format específic (exemple: CSV amb 3 camps)
+        String[] camps = linia.split(&quot;,&quot;);
+        if (camps.length == 3) {
+            // Validacions específiques per camp
+            try {
+                Integer.parseInt(camps[1].trim()); // Segon camp ha de ser número
+                valida = true;
+            } catch (NumberFormatException e) {
+                valida = false;
+            }
+        }
     }
-    
-    // Verificar format específic (exemple: CSV amb 3 camps)
-    String[] camps = linia.split(&quot;,&quot;);
-    if (camps.length != 3) {
-        return false;
-    }
-    
-    // Validacions específiques per camp
-    try {
-        Integer.parseInt(camps[1].trim()); // Segon camp ha de ser número
-        return true;
-    } catch (NumberFormatException e) {
-        return false;
-    }
+    return valida;
 }</code></pre>
   </div>
 </div>
@@ -1072,23 +1071,21 @@ private static void processarLot(List&lt;String&gt; lot) {
             if (!validarLinia(linia)) {
                 liniesErrònies++;
                 System.err.printf(&quot;Línia %d invàlida: %s%n&quot;, liniesProcessades, linia);
-                continue;
-            }
-            
-            // Processar línia vàlida
-            // ...
-            
-            // Informar progrés cada 1000 línies
-            if (liniesProcessades % 1000 == 0) {
-                System.out.printf(&quot;Processades %d línies...%n&quot;, liniesProcessades);
+            } else {
+                // Processar línia vàlida
+                // ...
+
+                // Informar progrés cada 1000 línies
+                if (liniesProcessades % 1000 == 0) {
+                    System.out.printf(&quot;Processades %d línies...%n&quot;, liniesProcessades);
+                }
             }
         }
         
     } catch (IOException e) {
         System.err.println(&quot;Error llegint fitxer: &quot; + e.getMessage());
-        return;
     }
-    
+
     long tempsFinal = System.currentTimeMillis();
     System.out.printf(&quot;Procés completat:%n&quot; +
                      &quot;- Línies processades: %d%n&quot; +
