@@ -14,11 +14,9 @@ author: itrascastro
 
 ## See it in action
 
-28 seconds, lost remote included:
+Lost the remote? Your phone is the remote now. The 28-second video is on its way to YouTube; meanwhile, [get the app on Google Play](https://play.google.com/store/apps/details?id=com.twiha.universaltvremote):
 
-<video controls preload="none" playsinline poster="/img/twiha-universal-tv-remote/remote-short-en-poster.jpg" style="display:block;width:min(360px,100%);height:auto;margin:0 auto;border-radius:16px;background:#0d0c2c" aria-label="Twiha Universal TV Remote short video">
-  <source src="/img/twiha-universal-tv-remote/remote-short-en.mp4" type="video/mp4" />
-</video>
+<a href="https://play.google.com/store/apps/details?id=com.twiha.universaltvremote"><img src="/img/twiha-universal-tv-remote/remote-short-en-poster.jpg" alt="Twiha Universal TV Remote — lost the remote? Get it on Google Play" style="display:block;width:min(360px,100%);height:auto;margin:0 auto;border-radius:16px" /></a>
 
 ## One app instead of a drawer of remotes
 
