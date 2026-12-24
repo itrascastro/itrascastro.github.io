@@ -12,6 +12,14 @@ author: itrascastro
 
 ![Twiha Universal TV Remote](/img/twiha-universal-tv-remote/feature-graphic.png)
 
+## See it in action
+
+28 seconds, lost remote included:
+
+<video controls preload="none" playsinline poster="/img/twiha-universal-tv-remote/remote-short-en-poster.jpg" style="display:block;width:min(360px,100%);height:auto;margin:0 auto;border-radius:16px;background:#0d0c2c" aria-label="Twiha Universal TV Remote short video">
+  <source src="/img/twiha-universal-tv-remote/remote-short-en.mp4" type="video/mp4" />
+</video>
+
 ## One app instead of a drawer of remotes
 
 Most universal remote apps do one job and charge a subscription for it. This one keeps every remote in your home in a single place: the living-room TV, the bedroom TV, the split air conditioner and the fan. You add each device once, switch between them in one tap, and the app opens on the one you used last.
