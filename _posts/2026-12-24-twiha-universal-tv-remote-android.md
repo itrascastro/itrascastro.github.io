@@ -14,9 +14,26 @@ author: itrascastro
 
 ## See it in action
 
-Lost the remote? Your phone is the remote now. The 28-second video is on its way to YouTube; meanwhile, [get the app on Google Play](https://play.google.com/store/apps/details?id=com.twiha.universaltvremote):
+Lost the remote? Your phone is the remote now. 28 seconds:
 
-<a href="https://play.google.com/store/apps/details?id=com.twiha.universaltvremote"><img src="/img/twiha-universal-tv-remote/remote-short-en-poster.jpg" alt="Twiha Universal TV Remote — lost the remote? Get it on Google Play" style="display:block;width:min(360px,100%);height:auto;margin:0 auto;border-radius:16px" /></a>
+<a href="https://youtube.com/shorts/W4eJdAsoLyY" rel="noopener" data-yt-embed="https://www.youtube-nocookie.com/embed/W4eJdAsoLyY?autoplay=1&amp;rel=0" aria-label="Twiha Universal TV Remote short video on YouTube" style="position:relative;display:block;width:min(360px,100%);aspect-ratio:9/16;margin:0 auto;border-radius:16px;overflow:hidden;background:#0d0c2c"><img src="https://i.ytimg.com/vi/W4eJdAsoLyY/oardefault.jpg" alt="Twiha Universal TV Remote — lost the remote? Watch the short video" width="720" height="1280" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block" /><span aria-hidden="true" style="position:absolute;inset:0;margin:auto;width:72px;height:72px;border-radius:50%;background:rgba(0,0,0,.55);color:#fff;font-size:28px;line-height:72px;text-align:center">&#9654;</span></a>
+<script>
+document.querySelectorAll('[data-yt-embed]').forEach(function (el) {
+  el.addEventListener('click', function (ev) {
+    ev.preventDefault();
+    var f = document.createElement('iframe');
+    f.src = el.getAttribute('data-yt-embed');
+    f.title = el.getAttribute('aria-label') || 'YouTube';
+    f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    f.referrerPolicy = 'strict-origin-when-cross-origin';
+    f.allowFullscreen = true;
+    f.setAttribute('style', 'display:block;width:min(360px,100%);aspect-ratio:9/16;margin:0 auto;border:0;border-radius:16px;background:#0d0c2c');
+    el.replaceWith(f);
+  });
+});
+</script>
+
+[Get the app on Google Play](https://play.google.com/store/apps/details?id=com.twiha.universaltvremote).
 
 ## One app instead of a drawer of remotes
 
